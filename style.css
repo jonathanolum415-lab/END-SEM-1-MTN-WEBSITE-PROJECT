@@ -84,7 +84,10 @@ img {
     background-position: center;
     border: 1px solid black;
     border-radius: 50px;
+<<<<<<< HEAD
     background-color: whitesmoke;
+=======
+>>>>>>> 6295a8302680dc2507f43063441e148ae32c057d
 }
 
 /* services */
@@ -166,6 +169,7 @@ textarea {
 .contact-info li {
     list-style-type: none;
 }
+<<<<<<< HEAD
 /* span */
 span {
     justify-content: right;
@@ -215,3 +219,5 @@ span {
         width: 100%;
     }
 }
+=======
+>>>>>>> 6295a8302680dc2507f43063441e148ae32c057d
