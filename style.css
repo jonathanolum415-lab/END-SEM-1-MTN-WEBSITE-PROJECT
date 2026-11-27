@@ -1,0 +1,164 @@
+html {
+    overscroll-behavior: smooth;
+}
+
+h1,
+h2 {
+    margin: 0;
+    padding: 0;
+    font-size: 24px;
+    font-family: poppins;
+    font-weight: 600px;
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: poppins;
+    background-color: rgb(226, 226, 217);
+}
+
+/* logo */
+.logo {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.logo img {
+    height: 50px;
+    width: 50px;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+/* navbar */
+.navbar {
+    background-color: yellow;
+    padding: 10px;
+    border-radius: 0px;
+    position: sticky;
+    border-bottom: 1px solid #ccc;
+    text-decoration: none;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    margin: 5px;
+    margin-bottom: auto;
+    padding: 5px;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    padding: 5px 5px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.nav-links li a:hover {
+    text-decoration: underline;
+    color: red;
+    cursor: pointer;
+}
+
+/* main */
+.hero {
+    text-align: center;
+    padding: 10px 10px;
+    background-position: center;
+}
+
+/* services */
+.services {
+    display: center;
+    text-align: center;
+    justify-content: space-around;
+    padding: 50px 20px;
+}
+
+.service-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.cta-button {
+    color: black;
+    background-color: yellow;
+    border: solid 1px black;
+    padding: 5px 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 50px;
+}
+
+/* footer */
+footer {
+    background-color: yellow;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* contacts */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    max-height: 400px;
+    margin: 10px auto;
+    border: 1px solid black;
+    border-radius: 50% solid black;
+    padding: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: rgb(158, 173, 104);
+}
+
+/* about */
+.container {
+    display: inline-block;
+    text-align: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    background-color: grey;
+}
+
+.map {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+/* contact-info */
+.contact-info li {
+    list-style-type: none;
+}
