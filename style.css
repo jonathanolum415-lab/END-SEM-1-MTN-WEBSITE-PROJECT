@@ -49,7 +49,8 @@ img {
     position: sticky;
     border-bottom: 1px solid #ccc;
     text-decoration: none;
-    margin: 0;
+    margin: 10px;
+    margin-bottom: auto;
 }
 
 .nav-links {
@@ -161,4 +162,53 @@ textarea {
 /* contact-info */
 .contact-info li {
     list-style-type: none;
+}
+/* span */
+span {
+    justify-content: right;
+    align-items: right;
+    font-weight: bold;
+    text-align: right;
+    justify-self: right;
+    padding: 10px;
+}
+
+@media screen {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+
+    form {
+        width: 100%;
+    }
 }
