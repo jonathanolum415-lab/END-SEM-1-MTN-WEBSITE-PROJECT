@@ -8,7 +8,7 @@ h2 {
     padding: 0;
     font-size: 24px;
     font-family: poppins;
-    font-weight: 600;
+    font-weight: 600px;
     text-align: center;
     text-decoration: underline;
 }
@@ -73,21 +73,11 @@ img {
     margin: 10px;
 }
 
-.nav-links li a:hover,
-.nav-links li a:focus {
+.nav-links li a:hover {
     text-decoration: underline;
     color: red;
     cursor: pointer;
 }
-
-.nav-links li a[aria-current="page"] {
-    color: #000;
-    background-color: #fff;
-    border: 2px solid #333;
-    border-radius: 50px;
-    text-decoration: underline;
-}
-
 .nav-button {
     border-radius: 50px;
     justify-content: right;
@@ -133,9 +123,10 @@ img {
 /* footer */
 footer {
     background-color: yellow;
-    color: #000;
+    color: #fff;
     text-align: center;
     padding: 10px 0;
+    color: black;
     font-weight: bold;
     cursor: pointer;
 }
@@ -148,7 +139,7 @@ form {
     max-height: 400px;
     margin: 10px auto;
     border: 1px solid black;
-    border-radius: 50%;
+    border-radius: 50% solid black;
     padding: 40px;
     font-size: 16px;
     font-weight: bold;
@@ -183,7 +174,6 @@ textarea {
 .contact-info li {
     list-style-type: none;
 }
-
 /* span */
 span {
     justify-content: right;
@@ -193,7 +183,6 @@ span {
     justify-self: right;
     padding: 10px;
 }
-
 .moving-text {
     width: 100%;
     overflow: hidden;
@@ -206,6 +195,7 @@ span {
     font-size: 16px;
     font-weight: 600;
     color: #222;
+
     animation: moveText 12s linear infinite;
 }
 
@@ -219,7 +209,7 @@ span {
     }
 }
 
-@media (max-width: 768px) {
+@media screen {
     img {
         max-width: 100%;
         height: auto;
@@ -241,10 +231,9 @@ span {
         padding: 12px 15px;
     }
 
-    .nav-links {
+    .navbar-nav {
         flex-direction: column;
-        align-items: center;
-        gap: 8px;
+        gap: 12px;
     }
 
     .container {
@@ -257,6 +246,5 @@ span {
 
     form {
         width: 100%;
-        box-sizing: border-box;
     }
 }
