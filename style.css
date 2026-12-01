@@ -8,7 +8,7 @@ h2 {
     padding: 0;
     font-size: 24px;
     font-family: poppins;
-    font-weight: 600px;
+    font-weight: 600;
     text-align: center;
     text-decoration: underline;
 }
@@ -73,11 +73,21 @@ img {
     margin: 10px;
 }
 
-.nav-links li a:hover {
+.nav-links li a:hover,
+.nav-links li a:focus {
     text-decoration: underline;
     color: red;
     cursor: pointer;
 }
+
+.nav-links li a[aria-current="page"] {
+    color: #000;
+    background-color: #fff;
+    border: 2px solid #333;
+    border-radius: 50px;
+    text-decoration: underline;
+}
+
 .nav-button {
     border-radius: 50px;
     justify-content: right;
@@ -123,10 +133,9 @@ img {
 /* footer */
 footer {
     background-color: yellow;
-    color: #fff;
+    color: #000;
     text-align: center;
     padding: 10px 0;
-    color: black;
     font-weight: bold;
     cursor: pointer;
 }
@@ -140,7 +149,6 @@ form {
     margin: 10px auto;
     border: 1px solid black;
     border-radius: 50%;
-    border: 1px solid black;
     padding: 40px;
     font-size: 16px;
     font-weight: bold;
@@ -175,6 +183,7 @@ textarea {
 .contact-info li {
     list-style-type: none;
 }
+
 /* span */
 span {
     justify-content: right;
@@ -184,6 +193,7 @@ span {
     justify-self: right;
     padding: 10px;
 }
+
 .moving-text {
     width: 100%;
     overflow: hidden;
@@ -196,7 +206,6 @@ span {
     font-size: 16px;
     font-weight: 600;
     color: #222;
-
     animation: moveText 12s linear infinite;
 }
 
@@ -232,9 +241,10 @@ span {
         padding: 12px 15px;
     }
 
-    .navbar-nav {
+    .nav-links {
         flex-direction: column;
-        gap: 12px;
+        align-items: center;
+        gap: 8px;
     }
 
     .container {
@@ -247,5 +257,6 @@ span {
 
     form {
         width: 100%;
+        box-sizing: border-box;
     }
 }
