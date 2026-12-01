@@ -139,7 +139,8 @@ form {
     max-height: 400px;
     margin: 10px auto;
     border: 1px solid black;
-    border-radius: 50% solid black;
+    border-radius: 50%;
+    border: 1px solid black;
     padding: 40px;
     font-size: 16px;
     font-weight: bold;
@@ -209,7 +210,7 @@ span {
     }
 }
 
-@media screen {
+@media (max-width: 768px) {
     img {
         max-width: 100%;
         height: auto;
